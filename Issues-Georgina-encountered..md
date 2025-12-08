@@ -31,7 +31,7 @@ In this commit, I had issues looping the code to create 3 barriers. I attempted 
 This commit only involved placing the coordinates of each barrier into the main code and tweaking them individually until they were spaced evenly.
 I also created a 4th barrier to fulfil the requirement.
 
-At this point, I was told to carry on with another section of another requirement so I moved onto the player lives.
+* At this point, I was told to carry on with another section of another requirement so I moved onto the player lives.
 
 ### Commit 5 - Player lives showing and working when player is hit by laser. However player icon will not move past midway.
 
