@@ -33,7 +33,7 @@ I also created a 4th barrier to fulfil the requirement.
 
 * At this point, I was told to carry on with another section of another requirement so I moved onto the player lives.
 
-### Commit 5 - Player lives showing and working when player is hit by laser. However player icon will not move past midway.
+### Commit 6 - Player lives showing and working when player is hit by laser. However player icon will not move past midway.
 In this commit, I originally wanted to use an image to display the player's lives, however due to time constraints, I was unable to. This meant that I turned to a simpler option of just displaying text in the top left corner that said "Lives = " and the number of lives left.
 This worked a lot better and I was then able to link this to the player being hit by the invader's bombs. 
 This caused some issues as the player icon would not move past midway due to the code trying to reset the players position. To fix this, I removed my exception and reset codes which then allowed the player to move properly.
